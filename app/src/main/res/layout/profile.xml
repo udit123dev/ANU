@@ -1,0 +1,92 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear1"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:paddingLeft="10dp"
+		android:paddingTop="10dp"
+		android:paddingRight="10dp"
+		android:paddingBottom="30dp"
+		android:background="#FFFFFF"
+		android:gravity="center_horizontal"
+		android:orientation="vertical"
+		android:layout_gravity="bottom">
+		<de.hdodenhof.circleimageview.CircleImageView
+			android:id="@+id/circleimageview1"
+			android:layout_width="100dp"
+			android:layout_height="100dp"
+			android:src="@drawable/test"
+			app:civ_border_width="3dp"
+			app:civ_border_color="#008DCD"
+			app:civ_circle_background_color="#FFFFFF"
+			app:civ_border_overlay="true" />
+		<LinearLayout
+			android:id="@+id/linear2"
+			android:layout_width="match_parent"
+			android:layout_height="150dp"
+			android:layout_margin="10dp"
+			android:padding="8dp"
+			android:background="#B3E5FC"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="vertical">
+			<LinearLayout
+				android:id="@+id/linear4"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:padding="8dp"
+				android:gravity="center_horizontal|center_vertical"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview_name"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Users Name"
+					android:textSize="25sp"
+					android:textStyle="bold"
+					android:textColor="#01579B" />
+				<ImageView
+					android:id="@+id/imageview1"
+					android:layout_width="30dp"
+					android:layout_height="30dp"
+					android:padding="3dp"
+					android:src="@drawable/verified"
+					android:scaleType="centerCrop" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear3"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_margin="10dp"
+				android:padding="8dp"
+				android:background="#ECEFF1"
+				android:gravity="center_horizontal|center_vertical"
+				android:orientation="vertical">
+				<TextView
+					android:id="@+id/textview4"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Unique Identification Code"
+					android:textSize="10sp"
+					android:textColor="#37474F" />
+				<TextView
+					android:id="@+id/textview_uid"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:paddingTop="5dp"
+					android:paddingBottom="5dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:text="UenUiehakaisIFwhEeheOHwjeEwyjehsH"
+					android:textSize="14sp"
+					android:textStyle="bold"
+					android:textColor="#263238"
+					android:singleLine="true" />
+			</LinearLayout>
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>
